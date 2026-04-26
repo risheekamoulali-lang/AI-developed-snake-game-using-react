@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake Radio",
+  "description": "A dark neon stylized React application combining a classic Snake game with a custom music player that plays dummy AI-generated tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
